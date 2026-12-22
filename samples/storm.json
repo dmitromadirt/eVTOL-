@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "seed": 42,
+  "weather": {
+    "windFromDeg": 240,
+    "windMs": 5,
+    "gustMs": 8,
+    "tempC": 8,
+    "precip": "none",
+    "precipPct": 30,
+    "visibilityKm": 10,
+    "cloudBaseM": 900,
+    "heating": true,
+    "mode": "O2",
+    "corridorMinM": 150,
+    "corridorMaxM": 450,
+    "levelStepM": 60,
+    "chargeKw": 300,
+    "reservePct": 20,
+    "padWindLimitMs": 10,
+    "padWindCloseMs": 15,
+    "minVisibilityKm": 1.5,
+    "minCloudBaseM": 150,
+    "simSpeed": 10,
+    "paused": false
+  },
+  "presetModel": "joby",
+  "spec": {
+    "R1": {
+      "stands": 3,
+      "chargers": 2,
+      "grid": 600,
+      "wind": 1.15,
+      "walk": 95
+    },
+    "G1": {
+      "stands": 4,
+      "chargers": 3,
+      "grid": 800,
+      "wind": 1,
+      "walk": 155
+    }
+  },
+  "check": 1,
+  "lanes": 1,
+  "desk": 50,
+  "security": 70,
+  "lift": 4,
+  "liftTime": 80,
+  "speed": 1.2,
+  "advance": 22,
+  "load": 90,
+  "road": 27,
+  "access": 8,
+  "exit": 7,
+  "battery": 60,
+  "discharge": 120,
+  "base": 30,
+  "heat": 80,
+  "target": 85,
+  "tolerance": 20,
+  "sourceDb": 82,
+  "limitDb": 55,
+  "distance": 150,
+  "events": [],
+  "plan": null,
+  "hourly": [
+    {
+      "stamp": "2025-01-02T06:00",
+      "tempC": 1.7,
+      "precip": "rain",
+      "precipPct": 4,
+      "windMs": 6.2,
+      "gustMs": 13.4,
+      "windFromDeg": 233
+    },
+    {
+      "stamp": "2025-01-02T07:00",
+      "tempC": 2,
+      "precip": "rain",
+      "precipPct": 2,
+      "windMs": 6.5,
+      "gustMs": 14,
+      "windFromDeg": 232
+    },
+    {
+      "stamp": "2025-01-02T08:00",
+      "tempC": 2.3,
+      "precip": "rain",
+      "precipPct": 2,
+      "windMs": 7,
+      "gustMs": 15,
+      "windFromDeg": 234
+    },
+    {
+      "stamp": "2025-01-02T09:00",
+      "tempC": 2.6,
+      "precip": "rain",
+      "precipPct": 2,
+      "windMs": 7.6,
+      "gustMs": 16.4,
+      "windFromDeg": 239
+    },
+    {
+      "stamp": "2025-01-02T10:00",
+      "tempC": 3,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 7.8,
+      "gustMs": 17,
+      "windFromDeg": 242
+    },
+    {
+      "stamp": "2025-01-02T11:00",
+      "tempC": 2.9,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 7.2,
+      "gustMs": 17.4,
+      "windFromDeg": 243
+    },
+    {
+      "stamp": "2025-01-02T12:00",
+      "tempC": 2.8,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 6.4,
+      "gustMs": 15.2,
+      "windFromDeg": 240
+    },
+    {
+      "stamp": "2025-01-02T13:00",
+      "tempC": 2.8,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 6.2,
+      "gustMs": 14.4,
+      "windFromDeg": 241
+    },
+    {
+      "stamp": "2025-01-02T14:00",
+      "tempC": 2.8,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 6.1,
+      "gustMs": 13.9,
+      "windFromDeg": 240
+    },
+    {
+      "stamp": "2025-01-02T15:00",
+      "tempC": 2.7,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 5.8,
+      "gustMs": 13.9,
+      "windFromDeg": 237
+    },
+    {
+      "stamp": "2025-01-02T16:00",
+      "tempC": 2.2,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 5.8,
+      "gustMs": 12.6,
+      "windFromDeg": 233
+    },
+    {
+      "stamp": "2025-01-02T17:00",
+      "tempC": 1.8,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 5.8,
+      "gustMs": 12.8,
+      "windFromDeg": 236
+    },
+    {
+      "stamp": "2025-01-02T18:00",
+      "tempC": 1.5,
+      "precip": "rain",
+      "precipPct": 2,
+      "windMs": 5.6,
+      "gustMs": 12.7,
+      "windFromDeg": 232
+    },
+    {
+      "stamp": "2025-01-02T19:00",
+      "tempC": 1.3,
+      "precip": "snow",
+      "precipPct": 6,
+      "windMs": 5.5,
+      "gustMs": 11.9,
+      "windFromDeg": 231
+    },
+    {
+      "stamp": "2025-01-02T20:00",
+      "tempC": 1.6,
+      "precip": "rain",
+      "precipPct": 2,
+      "windMs": 6,
+      "gustMs": 12.6,
+      "windFromDeg": 241
+    },
+    {
+      "stamp": "2025-01-02T21:00",
+      "tempC": 1.8,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 5.5,
+      "gustMs": 12.7,
+      "windFromDeg": 240
+    },
+    {
+      "stamp": "2025-01-02T22:00",
+      "tempC": 1.5,
+      "precip": "none",
+      "precipPct": 0,
+      "windMs": 4.7,
+      "gustMs": 11.8,
+      "windFromDeg": 238
+    }
+  ]
+}

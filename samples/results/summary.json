@@ -1,0 +1,26 @@
+[
+  {
+    "site": "R1",
+    "days": 365,
+    "scheduled": 46720,
+    "operations": 45000,
+    "passengers": 80831,
+    "cancelled": 911,
+    "diverted": 809,
+    "energy": 1235960.1,
+    "closedHours": 215,
+    "availability": 96.3
+  },
+  {
+    "site": "G1",
+    "days": 365,
+    "scheduled": 46720,
+    "operations": 46256,
+    "passengers": 83202,
+    "cancelled": 252,
+    "diverted": 212,
+    "energy": 1251022,
+    "closedHours": 58,
+    "availability": 99
+  }
+]

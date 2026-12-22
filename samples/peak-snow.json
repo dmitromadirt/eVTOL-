@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "seed": 42,
+  "weather": {
+    "windFromDeg": 240,
+    "windMs": 5,
+    "gustMs": 8,
+    "tempC": -5,
+    "precip": "snow",
+    "precipPct": 80,
+    "visibilityKm": 3,
+    "cloudBaseM": 400,
+    "heating": true,
+    "mode": "O3",
+    "corridorMinM": 150,
+    "corridorMaxM": 450,
+    "levelStepM": 60,
+    "chargeKw": 300,
+    "reservePct": 20,
+    "padWindLimitMs": 10,
+    "padWindCloseMs": 15,
+    "minVisibilityKm": 1.5,
+    "minCloudBaseM": 150,
+    "simSpeed": 10,
+    "paused": false
+  },
+  "presetModel": "joby",
+  "spec": {
+    "R1": {
+      "stands": 3,
+      "chargers": 2,
+      "grid": 600,
+      "wind": 1.15,
+      "walk": 95
+    },
+    "G1": {
+      "stands": 4,
+      "chargers": 3,
+      "grid": 800,
+      "wind": 1,
+      "walk": 155
+    }
+  },
+  "check": 1,
+  "lanes": 1,
+  "desk": 50,
+  "security": 70,
+  "lift": 4,
+  "liftTime": 80,
+  "speed": 1.2,
+  "advance": 22,
+  "load": 90,
+  "road": 27,
+  "access": 8,
+  "exit": 7,
+  "battery": 60,
+  "discharge": 120,
+  "base": 30,
+  "heat": 80,
+  "target": 85,
+  "tolerance": 20,
+  "sourceDb": 82,
+  "limitDb": 55,
+  "distance": 150,
+  "events": [
+    {
+      "kind": "charger",
+      "start": 0,
+      "end": 1021,
+      "target": "both"
+    }
+  ],
+  "plan": null
+}
